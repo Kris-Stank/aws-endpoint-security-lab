@@ -23,27 +23,16 @@ The infrastructure is provisioned using Infrastructure as Code (IaC), while secu
 
 
 | Technology | Purpose |
-
 |---|---|
-
 | Terraform | Infrastructure as Code |
-
 | AWS EC2 | Compute infrastructure |
-
 | Amazon VPC | Network isolation |
-
 | AWS IAM | Identity and access management |
-
 | AWS Systems Manager | Secure remote administration |
-
 | Amazon GuardDuty | Threat detection |
-
 | Amazon Inspector | Vulnerability assessment |
-
 | CIS Benchmarks | Security configuration assessment |
-
 | Amazon Linux 2023 | Operating system |
-
 | AWS CLI | Infrastructure verification |
 
 
@@ -163,17 +152,11 @@ The test successfully generated the following finding:
 
 
 | Attribute | Result |
-
 |---|---|
-
-| Finding type | Backdoor:EC2/C\&CActivity.B!DNS |
-
+| Finding type | Backdoor:EC2/C&CActivity.B!DNS |
 | Severity | High |
-
 | Detection source | DNS activity |
-
 | Finding count | 2 |
-
 | Test result | Successful |
 
 
@@ -191,15 +174,10 @@ Amazon Inspector successfully discovered the deployed EC2 instance and establish
 
 
 | Metric | Result |
-
 |---|---:|
-
 | Deployed EC2 instances | 1 |
-
 | Monitored EC2 instances | 1 |
-
 | EC2 monitoring coverage | 100% |
-
 | Active vulnerability findings | 0 |
 
 
@@ -217,15 +195,10 @@ A one-time CIS Level 1 Benchmark scan was performed against the Amazon Linux 202
 
 
 | Check status | Count | Percentage |
-
 |---|---:|---:|
-
 | Passed | 110 | 61.5% |
-
 | Failed | 48 | 26.8% |
-
 | Skipped | 21 | 11.7% |
-
 | **Total** | **179** | **100%** |
 
 
@@ -451,5 +424,6 @@ This project may generate AWS charges depending on service usage and account eli
 
 
 **Kristina Butorina**
+
 
 
